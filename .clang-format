@@ -1,0 +1,16 @@
+BasedOnStyle: LLVM
+ColumnLimit: 108
+IndentWidth: 4
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortFunctionsOnASingleLine: Empty
+BreakBeforeBraces: Attach
+SortIncludes: Never
+SeparateDefinitionBlocks: Always
+---
+Language: CSharp
+BasedOnStyle: Microsoft
+ColumnLimit: 114
+IndentWidth: 4
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortFunctionsOnASingleLine: Empty
+SortIncludes: Never

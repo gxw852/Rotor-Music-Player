@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Rotor</RootNamespace>
+    <AssemblyName>Rotor</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <OutputPath>..\dist\</OutputPath>
+    <CodePage>65001</CodePage>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Optimize>true</Optimize>
+    <ApplicationManifest>Rotor.manifest</ApplicationManifest>
+    <ApplicationIcon>Rotor.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System"/><Reference Include="System.Core"/>
+    <Reference Include="System.Windows.Forms"/><Reference Include="System.Drawing"/>
+    <Compile Include="Main.cs"/><Compile Include="Device.cs"/><Compile Include="Roll.cs"/>
+    <Compile Include="Score.cs"/><Compile Include="Midi.cs"/><Compile Include="Mp3.cs"/><Compile Include="AudioConvert.cs"/>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets"/>
+</Project>
